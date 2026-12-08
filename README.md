@@ -22,53 +22,55 @@ Use CSS to create an attractive webpage and properly align the Canvas.
 Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
-~~~<html>
-    <head>
-        <style>
-            body{
-                display: flex;
-                justify-content: center; 
-                align-items: center;     
-                height: 100vh;           
-                margin: 0;
-            }
-        </style>
-    </head>
-  <body>
-    <canvas id="myCanvas" width="300" height="300"></canvas>
-
-    <script>
-      let canvas = document.getElementById("myCanvas");
-      let ctx = canvas.getContext("2d");
-
-      ctx.beginPath();
-      ctx.arc(150, 150, 100, 0, 2 * Math.PI);
-      ctx.fillStyle = "yellow";
-      ctx.fill();
-      ctx.stroke();
-
-      ctx.beginPath();
-      ctx.arc(115, 120, 10, 0, 2 * Math.PI);
-      ctx.fillStyle = "black";
-      ctx.fill();
-
-      ctx.beginPath();
-      ctx.arc(185, 120, 10, 0, 2 * Math.PI);
-      ctx.fillStyle = "black";
-      ctx.fill();
-
-      ctx.beginPath();
-      ctx.arc(150, 150, 50, 0, Math.PI);
-      ctx.strokeStyle = "black";
-      ctx.lineWidth = 5;
-      ctx.stroke();
-    </script>
-  </body>
-</html>~~~
+            <html>
+                <head>
+                    <style>
+                        body{
+                            display: flex;
+                            justify-content: center; 
+                            align-items: center;     
+                            height: 100vh;           
+                            margin: 0;
+                        }
+                    </style>
+                </head>
+              <body>
+                <canvas id="myCanvas" width="300" height="300"></canvas>
+            
+                <script>
+                  let canvas = document.getElementById("myCanvas");
+                  let ctx = canvas.getContext("2d");
+            
+                  ctx.beginPath();
+                  ctx.arc(150, 150, 100, 0, 2 * Math.PI);
+                  ctx.fillStyle = "yellow";
+                  ctx.fill();
+                  ctx.stroke();
+            
+                  ctx.beginPath();
+                  ctx.arc(115, 120, 10, 0, 2 * Math.PI);
+                  ctx.fillStyle = "black";
+                  ctx.fill();
+            
+                  ctx.beginPath();
+                  ctx.arc(185, 120, 10, 0, 2 * Math.PI);
+                  ctx.fillStyle = "black";
+                  ctx.fill();
+            
+                  ctx.beginPath();
+                  ctx.arc(150, 150, 50, 0, Math.PI);
+                  ctx.strokeStyle = "black";
+                  ctx.lineWidth = 5;
+                  ctx.stroke();
+                </script>
+              </body>
+            </html>
 
 
 ## OUTPUT
-<img width="612" height="459" alt="istockphoto-2183025497-612x612" src="https://github.com/user-attachments/assets/8e875065-d515-4df5-8c49-fa474841a7da" />
+
+<img width="938" height="532" alt="Screenshot 2026-12-05 132607" src="https://github.com/user-attachments/assets/f2014af5-aea4-4cc9-83c3-9d1dcda071cd" />
+
 
 
 
