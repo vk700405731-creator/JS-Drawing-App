@@ -68,7 +68,10 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 
 ## OUTPUT
-<img src="C:\Users\acer\Pictures\Screenshots\Screenshot 2026-12-05 132607.png>
+<img width="612" height="459" alt="istockphoto-2183025497-612x612" src="https://github.com/user-attachments/assets/8e875065-d515-4df5-8c49-fa474841a7da" />
+
+
+
 
 
 
